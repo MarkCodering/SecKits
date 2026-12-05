@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "baseline_date": "2026-12-05",
+  "max_evidence_age_hours": 24,
+  "profiles": {
+    "standard": {
+      "aead": ["AES-256-GCM", "ChaCha20-Poly1305"],
+      "kem": ["ML-KEM-768", "ML-KEM-1024"],
+      "tls_group": ["X25519MLKEM768", "SecP256r1MLKEM768", "SecP384r1MLKEM1024"],
+      "tls_cipher": ["TLS_AES_256_GCM_SHA384", "TLS_CHACHA20_POLY1305_SHA256"],
+      "signature": ["ML-DSA-65", "ML-DSA-87", "SLH-DSA-SHA2-192s", "SLH-DSA-SHA2-256s"],
+      "hash": ["SHA-256", "SHA-384", "SHA-512", "SHA3-256", "SHA3-512"],
+      "mac": ["HMAC-SHA-256", "HMAC-SHA-384", "HMAC-SHA-512"],
+      "kdf": ["HKDF-SHA-256", "HKDF-SHA-384", "HKDF-SHA-512"],
+      "password_hash": ["Argon2id"],
+      "transport": ["TLS1.3"],
+      "rng": ["OS-CSPRNG"],
+      "storage_sector": ["AES-256-XTS"]
+    },
+    "high": {
+      "aead": ["AES-256-GCM"],
+      "kem": ["ML-KEM-1024"],
+      "tls_group": ["SecP384r1MLKEM1024"],
+      "tls_cipher": ["TLS_AES_256_GCM_SHA384"],
+      "signature": ["ML-DSA-87", "SLH-DSA-SHA2-256s"],
+      "hash": ["SHA-384", "SHA-512", "SHA3-512"],
+      "mac": ["HMAC-SHA-384", "HMAC-SHA-512"],
+      "kdf": ["HKDF-SHA-384", "HKDF-SHA-512"],
+      "password_hash": ["Argon2id"],
+      "transport": ["TLS1.3"],
+      "rng": ["OS-CSPRNG"],
+      "storage_sector": ["AES-256-XTS"]
+    }
+  },
+  "required_reviews": ["standards_errata", "security_authorities", "cryptanalysis", "vendor_advisories", "dependency_inventory"],
+  "required_controls": ["threat_model", "inventory_complete", "provider_validation", "parameters_and_protocol", "key_lifecycle", "randomness_and_nonce", "authentication_and_downgrade", "side_channel_and_failure", "conformance_and_integration_tests", "negative_and_misuse_tests", "source_and_secret_scan", "sbom_and_dependency_scan", "migration_and_rollback", "runtime_configuration", "compliance_scope"],
+  "restricted": ["RSA", "standalone classical ECC", "TLS 1.2", "legacy signature verification", "legacy data decryption"],
+  "research_only": ["HQC", "FN-DSA/Falcon until separately approved", "unstandardized algorithm or protocol"],
+  "prohibited": ["DES", "3DES", "RC4", "MD5 for security", "SHA-1 for new security uses", "ECB for data encryption", "unauthenticated CBC", "raw RSA", "custom cryptography", "insecure RNG", "TLS certificate validation bypass", "silent fallback"]
+}

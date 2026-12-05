@@ -1,0 +1,132 @@
+{
+  "policy_version": "1.0.0",
+  "revision": "",
+  "reviewed_at": "",
+  "author": "",
+  "profile": "standard",
+  "scope": "",
+  "threat_model": "",
+  "residual_risk": "",
+  "migration_rollback": "",
+  "peer_authentication": "",
+  "uses": [
+    {
+      "purpose": "aead",
+      "algorithm": "AES-256-GCM",
+      "location": "",
+      "provider": "",
+      "provider_version": "",
+      "parameters": "",
+      "protocol_context": ""
+    }
+  ],
+  "packages": [
+    {
+      "ecosystem": "",
+      "name": "",
+      "version": ""
+    }
+  ],
+  "no_packages_rationale": "",
+  "reviews": {
+    "standards_errata": {
+      "status": "pending",
+      "checked_at": "",
+      "urls": [],
+      "finding": ""
+    },
+    "security_authorities": {
+      "status": "pending",
+      "checked_at": "",
+      "urls": [],
+      "finding": ""
+    },
+    "cryptanalysis": {
+      "status": "pending",
+      "checked_at": "",
+      "urls": [],
+      "finding": ""
+    },
+    "vendor_advisories": {
+      "status": "pending",
+      "checked_at": "",
+      "urls": [],
+      "finding": ""
+    },
+    "dependency_inventory": {
+      "status": "pending",
+      "checked_at": "",
+      "urls": [],
+      "finding": ""
+    }
+  },
+  "controls": {
+    "threat_model": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "inventory_complete": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "provider_validation": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "parameters_and_protocol": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "key_lifecycle": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "randomness_and_nonce": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "authentication_and_downgrade": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "side_channel_and_failure": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "conformance_and_integration_tests": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "negative_and_misuse_tests": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "source_and_secret_scan": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "sbom_and_dependency_scan": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "migration_and_rollback": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "runtime_configuration": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "compliance_scope": {
+      "status": "pending",
+      "evidence": ""
+    }
+  },
+  "approval": {
+    "reviewer": "",
+    "revision": "",
+    "status": "pending",
+    "approved_at": "",
+    "reference": ""
+  }
+}
