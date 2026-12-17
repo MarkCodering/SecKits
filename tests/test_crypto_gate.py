@@ -1,12 +1,10 @@
 import copy
 import datetime as dt
-import importlib.util
-import pathlib
 import unittest
 
-spec = importlib.util.spec_from_file_location('gate', pathlib.Path(__file__).resolve().parents[1] / 'scripts/check_adoption.py')
-gate = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(gate)
+from _load import load
+
+gate = load('cryptographic-security-guardian', 'check_adoption.py')
 NOW = dt.datetime(2026,12,5,5,30,tzinfo=dt.timezone.utc)
 REV = 'a'*40
 
