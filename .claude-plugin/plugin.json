@@ -1,0 +1,13 @@
+{
+  "name": "seckits",
+  "displayName": "SecKits",
+  "version": "2.0.0",
+  "description": "Security skills for developers: full repo audits, secret scanning, dependency CVE checks, secure code review, threat modeling, infrastructure and CI hardening, web and AI application security, and cryptography review.",
+  "author": {
+    "name": "MarkCodering",
+    "url": "https://github.com/MarkCodering"
+  },
+  "homepage": "https://github.com/MarkCodering/SecKits#readme",
+  "repository": "https://github.com/MarkCodering/SecKits",
+  "keywords": ["security", "appsec", "secrets", "dependencies", "sast", "threat-modeling", "devsecops", "cryptography", "llm-security"]
+}

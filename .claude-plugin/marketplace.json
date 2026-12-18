@@ -1,0 +1,15 @@
+{
+  "name": "seckits",
+  "description": "Security skills for coding agents",
+  "owner": {
+    "name": "MarkCodering",
+    "url": "https://github.com/MarkCodering"
+  },
+  "plugins": [
+    {
+      "name": "seckits",
+      "source": "./",
+      "description": "Audit a repo, scan for secrets, check dependencies for CVEs, review code, model threats, and harden infrastructure, web apps, AI apps and cryptography."
+    }
+  ]
+}
